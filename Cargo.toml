@@ -1,0 +1,19 @@
+[package]
+name = "authkeys-audit"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+license = "MIT OR Apache-2.0"
+description = "Audit OpenSSH authorized_keys files: key types and sizes, SHA256 fingerprints, duplicates, options and expiry"
+repository = "https://github.com/thanhan92f1/authkeys-audit"
+readme = "README.md"
+keywords = ["ssh", "openssh", "authorized-keys", "audit", "security"]
+categories = ["command-line-utilities", "authentication"]
+exclude = [".github/"]
+
+[dependencies]
+base64 = "0.22"
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
